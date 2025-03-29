@@ -1,0 +1,30 @@
+Entry #1
+	Bellomo, Sophie
+	24 Toronado St, Casa Blanca, AZ 85121
+	GPA4.0
+
+Entry #2
+	Carmona, Gernot
+	92 Big Oaks Ct, Wheelersburg, OH 45694
+	GPA2.82
+
+Entry #3
+	Davison, Kokoro
+	427 E Maidens Tear Blvd, Dallesport, WA 98617
+	GPA3.65
+
+Entry #4
+	Elliston, Jason
+	172 Northwatch Dr, North Lauderdale, FL 33068
+	GPA3.97
+
+Entry #5
+	Levitt, Dionisio
+	1134 Fishermans Dr, Monson, MA 01057
+	GPA3.2
+
+Entry #6
+	Sanders, Coral
+	8 Deserts Kiss Rd, Battle Mountain, NV 89820
+	GPA3.88
+
